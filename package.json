@@ -1,0 +1,10 @@
+{
+  "name": "war-card-game",
+  "version": "1.0.0",
+  "description": "Automated 2-player WAR card game",
+  "main": "warGame.js",
+  "type": "module",
+  "scripts": {
+    "start": "node warGame.js"
+  }
+}
